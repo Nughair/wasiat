@@ -8,7 +8,10 @@ No lawyer, no custodian, no seed phrase taped under a drawer, and no family argu
 
 - **Realm:** `gno.land/r/g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43/wasiat`
 - **Package:** `gno.land/p/g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43/faraid` (importable fara'id engine with exact rational arithmetic)
-- **Testnet:** see [Deployment](#deployment)
+- **Live on Onyx testnet (`onyx-1`):** https://onyx.testnets.gno.land/r/g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43/wasiat
+- **Calculator, no wallet:** https://onyx.testnets.gno.land/r/g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43/wasiat:calc?wife=1&sons=2&daughters=1&father=1&mother=1&gnot=1200
+- **Demo estate (live, 5 GNOT):** https://onyx.testnets.gno.land/r/g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43/wasiat:e/g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43
+- **Source on gnoweb:** https://onyx.testnets.gno.land/r/g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43/wasiat$source
 
 Demo video: [wasiat_demo.mp4](https://github.com/Nughair/wasiat/releases/download/v0.1.0/wasiat_demo.mp4)
 
@@ -95,7 +98,12 @@ gnodev local
 
 ## Deployment
 
-See [DEPLOY.md](DEPLOY.md) for the gno.land testnet links.
+Deployed to Onyx (`onyx-1`) on 6 Dec 2026 under the deployer's own namespace:
+
+- Package `gno.land/p/g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43/faraid` (tx `beVqy6kanOcD2HQIUxHR9b2sUpojMMQSrqudit/JbHI=`)
+- Realm `gno.land/r/g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43/wasiat` (tx `xQJ0YRCtNYNZXDr2Wy6ZZ4RHPPfIkVBzu4OTXIcxsGg=`)
+
+Redeploy with [DEPLOY.md](DEPLOY.md).
 
 ## License
 
