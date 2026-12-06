@@ -1,6 +1,6 @@
 # Deployment
 
-Pending: the deployer address `g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43` needs testnet GNOT from https://faucet.gno.land first.
+Target: onyx-1 testnet. Realm: https://onyx.testnets.gno.land/r/g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43/wasiat (pending faucet funding of the deployer).
 
 ```bash
 gnokey maketx addpkg -pkgpath gno.land/p/g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43/faraid -pkgdir p/faraid \
