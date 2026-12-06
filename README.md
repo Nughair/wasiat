@@ -10,6 +10,12 @@ No lawyer, no custodian, no seed phrase taped under a drawer, and no family argu
 - **Package:** `gno.land/p/g1pt8lc7x3uqex5rftxwczr9a59x7xtmezpjrc43/faraid` (importable fara'id engine with exact rational arithmetic)
 - **Testnet:** see [Deployment](#deployment)
 
+Demo video: [wasiat_demo.mp4](https://github.com/Nughair/wasiat/releases/download/v0.1.0/wasiat_demo.mp4)
+
+| Calculator | Executed estate |
+|---|---|
+| ![calculator](media/02_calc.png) | ![executed](media/07_grandpa_executed.png) |
+
 ## Try it without a wallet
 
 The realm doubles as a fara'id calculator that renders in gnoweb. Click `+`/`−` next to each relative and the table updates:
